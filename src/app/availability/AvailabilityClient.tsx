@@ -338,7 +338,7 @@ export default function AvailabilityClient({ lang }: Props) {
                 const hover = !disabled ? "hover:bg-olive hover:text-white" : "";
 
                 const unavailableCls = unavailable ? "bg-red-50 text-red-500 line-through rounded-full" : "";
-                const tooEarlyCls = tooEarly ? "text-gray-200" : "";
+                const tooEarlyCls = tooEarly ? "text-gray-300" : "";
 
                 // Range is soft olive, edges are solid olive
                 const rangeCls = inRange ? "bg-olive/20" : "";

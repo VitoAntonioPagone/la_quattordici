@@ -33,8 +33,8 @@ export default function MapEmbedWithConsent({ lang }: { lang: Lang }) {
   }
 
   return (
-    <div className="w-full h-full bg-stone/40 flex items-center justify-center p-8">
-      <div className="max-w-md text-center bg-white/95 backdrop-blur rounded-lg shadow-xl p-8 border border-stone">
+    <div className="w-full h-full bg-stone/40 flex items-center justify-center p-6 pb-48 sm:p-8 sm:pb-48">
+      <div className="max-w-md text-center bg-white/95 backdrop-blur rounded-lg shadow-xl p-6 sm:p-8 border border-stone">
         <h4 className="font-serif text-2xl text-charcoal mb-4">{text.title}</h4>
         <p className="text-sm text-gray-600 leading-relaxed mb-6">{text.body}</p>
         <div className="flex flex-col sm:flex-row gap-3 justify-center">

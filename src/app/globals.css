@@ -1,5 +1,45 @@
 @import "tailwindcss";
 
-html, body {
+@theme {
+  --color-olive: #6B705C;
+  --color-olive-dark: #484C3D;
+  --color-cream: #F5F5F0;
+  --color-paper: #FDFBF7;
+  --color-charcoal: #1A1A1A;
+  --color-stone: #E6E2DD;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Lato", sans-serif;
+
+  --tracking-widest-xl: 0.2em;
+}
+
+html,
+body {
   height: 100%;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #999;
 }

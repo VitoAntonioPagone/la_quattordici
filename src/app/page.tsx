@@ -156,7 +156,7 @@ style={{
     {/* Discover -> Apartment */}
     <a
       href="#apartment"
-      className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-80 hover:opacity-100 transition-opacity"
+      className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white opacity-85 hover:opacity-100 transition-opacity drop-shadow-sm"
     >
       <span className="text-[10px] uppercase tracking-[0.2em]">{t.discover}</span>
       <span className="material-symbols-outlined text-white text-3xl font-light">
